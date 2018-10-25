@@ -1,7 +1,8 @@
 Welcome to the SFM wiki!
-#Functionality
+# Functionality
 Used MapDB to store ( HTreeMap<String,long[]> ) words with their timestamp. Key is the word from log file. Value is an array of long values. Here word count is 5, so last six occurence time is stored. While checking the string is valid or not, these 6 values are checked. If any of them is within last 24 hours false is returned, true otherwise.
-##How does it operate ?
+
+## How does it operate ?
 * Suppose "NullPointerException" occurs in log files.
 * NullPointerException is key and value stored as [0, 0, 0, 0, 0, 1540449668000] - at this state, validity of string "NullPointerException"  is true. "NullPointerException"
 * is [0, 0, 0, 0, 1540449668000,1540450982000] - at this state, validity of string "is"  is true
