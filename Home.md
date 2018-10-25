@@ -21,5 +21,5 @@ In last three cases string "is" was appeared more than 5 times in log file withi
 5. org.deb.SFM.service.SFMServiceImpl.java
 6. org.deb.SFM.watcher.directory.FolderWatcher.java
 
-#Test Files
+# Test Files
 1. org.deb.SFM.SfmApplicationTests.java
