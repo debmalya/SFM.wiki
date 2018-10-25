@@ -23,3 +23,9 @@ In last three cases string "is" was appeared more than 5 times in log file withi
 
 # Test Files
 1. org.deb.SFM.SfmApplicationTests.java
+
+# Technologies Used
+* Spring Boot
+* Quartz Scheduler
+* MapDB
+* REST API
